@@ -1,6 +1,6 @@
 * v2ray-core:
-> before v2script v1.1.6: /etc/v2ray/config.json
-> /usr/local/etc/v2ray/config.json
+ * before v2script v1.1.6: /etc/v2ray/config.json
+ * /usr/local/etc/v2ray/config.json
 * trojan-go: /etc/trojan-go/config.json
 * tls-shunt-proxy: /etc/tls-shunt-proxy/config.yaml
 * caddyserver: /usr/local/etc/caddy/Caddyfile
